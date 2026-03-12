@@ -1,0 +1,18 @@
+{
+  "name": "thuonglethi346-hub/claude_image_app",
+  "description": "Claude Image official website backlink helper package.",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://www.claude-image.app",
+  "require": {
+    "php": ">=7.4"
+  },
+  "autoload": {
+    "psr-4": {
+      "Backlink\\\\": "src/"
+    }
+  },
+  "keywords": [
+    "claude_image_app"
+  ]
+}
